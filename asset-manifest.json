@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fwstd1290/lr7gis/static/css/main.7f4dc822.css",
+    "main.js": "/fwstd1290/lr7gis/static/js/main.a6d8821e.js",
+    "index.html": "/fwstd1290/lr7gis/index.html",
+    "main.7f4dc822.css.map": "/fwstd1290/lr7gis/static/css/main.7f4dc822.css.map",
+    "main.a6d8821e.js.map": "/fwstd1290/lr7gis/static/js/main.a6d8821e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f4dc822.css",
+    "static/js/main.a6d8821e.js"
+  ]
+}
